@@ -36,6 +36,7 @@ Example of basic adapter trimming:
 For more detailed please have a look the link below.
 
 Installation : https://github.com/rrwick/Porechop
+
 Basic use : http://porecamp.github.io/2017/adapter_trimming.html. 
 
 Once you have per-process your raw reads you can run genome assembly.
@@ -79,9 +80,8 @@ In the next step you need to run error correction with illumina reads.
 `samtools index aln.bam`
 `samtools faidx genome.fasta
 `
-# Run Pilon
 
-pilon --genome genome.fasta --frags aln.bam --output pilon1 --fix all --mindepth 0.5 --changes --verbose --threads 32
+`pilon --genome genome.fasta --frags aln.bam --output pilon1 --fix all --mindepth 0.5 --changes --verbose --threads 32`
 
 **6. Circularization:**
 
