@@ -9,20 +9,20 @@ Resources
 
 Tools used in this tutorial:
 
-	canu 	v1.7
+	canu v1.7
 	infoseq and sizeseq v6.6.0.0
 	circlator v1.5.1 	
 	bwa v0.7.15
 	samtools v1.3.1
 	spades v3.10.1
 	blast v2.4.0+
-	pilon 	v1.20
+	pilon v1.20
 
 **Steps:**
 
 **1. Read and adapter trimming**
 
-Many users recommended to run adaptor and read trimming of Oxford Nanopore reads before run to any assembly. One recommend tool by using Porechop. This tool will trim adapters off read ends and split some chimeric reads, both of which make assembler job a little bit easier. Porechop also able to demultiplex barcoded reads, directly from Albacore output directory
+Many users recommended to run adaptor and read trimming of Oxford Nanopore reads before run to any assembly. One recommend tool Porechop. This tool will trim adapters off read ends and split some chimeric reads, both of which make assembler job a little bit easier. Porechop also able to demultiplex barcoded reads, directly from Albacore output directory
 Example of basic adapter trimming:
 
 `porechop -i input_reads.fastq.gz -o output_reads.fastq.gz ----threads <40>
@@ -91,4 +91,6 @@ Once you have run error correction last step is genome circularization. Here you
 `
 
 output : You can find the output “Example: 04.merge.circularise.log”. Cirulator also oriented at your final genome according to dnaA.  
+
+## Useful link 
 
