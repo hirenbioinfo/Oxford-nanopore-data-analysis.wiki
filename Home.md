@@ -3,7 +3,8 @@
 
 
 This tutorial demonstrates how we can use oxford nanopore sequence reads to assemble a bacterial genome, including error correcting the assembly with short Illumina reads and genome circularization.
-Resources
+
+
 Tools used in this tutorial:
 
 1.[canu v1.7](https://canu.readthedocs.io/en/latest/index.html)
@@ -14,15 +15,17 @@ Tools used in this tutorial:
 
 4.[bwa v0.7.15](https://github.com/lh3/bwa) 
 
-5.samtools v1.3.1
+5.[samtools v1.3.1](http://samtools.sourceforge.net/)
 
-6.spades v3.10.1
+6.[spades v3.10.1](http://cab.spbu.ru/software/spades/)
 
-7.makeblastdb and blastn (part of blast) v2.4.0+
+7.[makeblastdb and blastn v2.4.0+](https://www.ncbi.nlm.nih.gov/books/NBK52640/) 
 
-8.pilon v1.20
-9. Bandage
-10. Prokka 
+8.[pilon v1.20](https://github.com/broadinstitute/pilon/wiki)
+
+9.[Bandage](https://rrwick.github.io/Bandage/)
+
+10.[Prokka](https://github.com/tseemann/prokka) 
 
 
 Steps:
@@ -31,17 +34,20 @@ Steps:
 
 Many users recommended to run adaptor and read trimming of Oxford Nanopore reads before run to any assembly. One recommend tool by using Porechop. This tool will trim adapters off read ends and split some chimeric reads, both of which make assembler job a little bit easier. Porechop also able to demultiplex barcoded reads, directly from Albacore output directory
 Example of basic adapter trimming:
+```
 porechop -i input_reads.fastq.gz -o output_reads.fastq.gz ----threads <40>
 Trimmed reads to stdout, if you prefer:
 porechop -i input_reads.fastq.gz > output_reads.fastq
 
+```
+
 For more detailed please have a look the link below.
 
-Installation : https://github.com/rrwick/Porechop
+[proechop](https://github.com/rrwick/Porechop)
 
 Basic use : http://porecamp.github.io/2017/adapter_trimming.html. 
 
-Once you have per-process your raw reads you can run genome assembly.
+Once you have per-process (we are expecting you have done primmer and adapter trimming) your raw reads you can run genome assembly.
 
 ## 2. Assembley : Use Canu v1.7 (please note about the canu version according to developer, the latest version of canu work better for automatic plasmid rescue)
 
