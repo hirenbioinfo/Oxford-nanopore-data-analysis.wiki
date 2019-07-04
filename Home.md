@@ -6,21 +6,23 @@ This tutorial demonstrates how we can use oxford nanopore sequence reads to asse
 Resources
 Tools used in this tutorial:
 
-[canu v1.7](https://canu.readthedocs.io/en/latest/index.html)
+1.[canu v1.7](https://canu.readthedocs.io/en/latest/index.html)
 
-[infoseq](http://www.bioinformatics.nl/cgi-bin/emboss/infoseq)  and [sizeseq v6.6.0.0](http://www.bioinformatics.nl/cgi-bin/emboss/sizeseq)
+2.[infoseq](http://www.bioinformatics.nl/cgi-bin/emboss/infoseq)  and [sizeseq v6.6.0.0](http://www.bioinformatics.nl/cgi-bin/emboss/sizeseq)
 
-[circlator v1.5.1](http://sanger-pathogens.github.io/circlator/)
+3.[circlator v1.5.1](http://sanger-pathogens.github.io/circlator/)
 
-[bwa v0.7.15](https://github.com/lh3/bwa) 
+4.[bwa v0.7.15](https://github.com/lh3/bwa) 
 
-samtools v1.3.1
+5.samtools v1.3.1
 
-spades v3.10.1
+6.spades v3.10.1
 
-makeblastdb and blastn (part of blast) v2.4.0+
+7.makeblastdb and blastn (part of blast) v2.4.0+
 
-pilon v1.20
+8.pilon v1.20
+9. Bandage
+10. Prokka 
 
 
 Steps:
