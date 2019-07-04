@@ -49,32 +49,34 @@ Basic use : http://porecamp.github.io/2017/adapter_trimming.html.
 
 Once you have per-process (we are expecting you have done primmer and adapter trimming) your raw reads you can run genome assembly.
 
-## 2. Assembley : Use Canu v1.7 (please note about the canu version according to developer, the latest version of canu work better for automatic plasmid rescue)
+## 2. Genome assembly : Use Canu v1.7 (please note about the canu version according to developer, the latest version of canu work better for automatic plasmid rescue)
 
 ```
-<your path where canu installed> canu -p ecoli -d ecoli-oxford genomeSize=4.8m -nanopore-raw oxford.fasta
+canu -p ecoli -d ecoli-oxford genomeSize=4.8m -nanopore-raw oxford.fasta
 
 Output : 
 
 ```
 
-Move 	into canu_out dir and ls 	to 	see the output files.
+Move 	into canu_out dir to see the output files.
 	
-	The canu.contigs.fasta are the assembled sequences.
+	canu.contigs.fasta are the assembled sequences.
 	
-	The canu.unassembled.fasta are the reads that could not be 	assembled.
+	canu.unassembled.fasta are the reads that could not be assembled.
 	
-	The canu.correctedReads.fasta.gz are the corrected Nanopore reads 	that were used in the assembly.
+	canu.correctedReads.fasta.gz are the corrected Nanopore reads that were used in the assembly.
 	
-	The canu.file.gfa is the graph of the assembly.
-after runnning assembly you will get a file “XXXXcontigs.fasta”, which is the final assembled output. In the output folder you can find assembly statistics also. Canu have many different option also such as you can change number of  threads while running lummerland server. Please have a look all detailed in the link bellow.  http://canu.readthedocs.io/en/latest/
+	canu.file.gfa is the graph of the assembly.
+
+After runnning assembly you will get a file “XXXXcontigs.fasta”, which is the final assembled output. In the output folder you can find assembly statistics also. Canu have many different option also such as you can change number of  threads while running lummerland server. Please have a look all detailed in the link below.  
+http://canu.readthedocs.io/en/latest/
 
 
 ## 3. Display summary information about the contigs: (infoseq is a tool from EMBOSS)
 
 ```
 infoseq canu.contigs.fasta
-	This will show the contigs found by Canu. e.g.,
+	##This will show the contigs found by Canu. e.g.,
    - tig00000001   49XXXXX
 This looks like a approximately 4.9 million bases, which is to be chromosome.
 ```
@@ -101,7 +103,8 @@ Once you have run error correction last step is genome circularization. Here you
 
 ```circlator all --threads 8 --verbose canu.contigs.fasta canu_outdir canu.correctedReads.fasta.gz circlator_outdir ```
 
-## 6. Gene Annotation
+## 6. Genome Annotation
+
 We will use Prokka for the genome annotation, the only required input is the contig.fasta file. It is recommended before to run contigs size greater than 200 bp in length.     
 
 ```
