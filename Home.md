@@ -93,4 +93,11 @@ Once you have run error correction last step is genome circularization. Here you
 
 ```circlator all --threads 8 --verbose canu.contigs.fasta canu_outdir canu.correctedReads.fasta.gz circlator_outdir ```
 
+## 6. Gene Annotation
+We will use Prokka for the genome annotation, the only required input is the contig.fasta file. It is recommended before to run contigs size greater than 200 bp in length.     
+
+```
+prokka --outdir circular --prefix test_prokka contig1.fasta
+```
+
 
