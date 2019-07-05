@@ -1,4 +1,7 @@
-# Antibiotic resistance gene finding
+# Tutorial for antibiotic resistance gene finding  
+
+## ABR gene finding by using using abricate
+
 
 Once you have assembled genome in hand you can use [abricate](https://github.com/tseemann/abricate)for easy and fast screening for antibiotic resistance gene. 
 
@@ -8,11 +11,11 @@ conda install -c bioconda abricate
 conda install -c bioconda/label/cf201901 abricate 
 
 ```
-
 best practice 
 
 ```
-# Run abricate on each .fa file
+ **Run abricate on each .fa file**
+
  abricate 1.fna > 1.tab
  abricate 2.fna > 2.tab
  .......................
@@ -33,3 +36,20 @@ done
 or abricate --summary *tab > out_combined_all.tab
 
 ```
+## ABR gene finding by using using CARD
+
+For more information : https://github.com/arpcard
+
+## ABR gene finding using Resfinder 
+
+For more information : https://cge.cbs.dtu.dk/services/ResFinder/
+
+## ABR gene finding using arg-annot 
+
+for more inforamtion http://backup.mediterranee-infection.com/article.php?laref=282&titre=arg-annot
+
+## ABR gene finding by using LS-BSR pipeline (here you can add your customised database for gene screening)
+
+For more information https://github.com/jasonsahl/LS-BSR
+
+
