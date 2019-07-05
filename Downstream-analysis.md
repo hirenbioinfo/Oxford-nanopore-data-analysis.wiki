@@ -59,5 +59,7 @@ For more information: https://docs.patricbrc.org/user_guides/data/data_types/ant
 https://github.com/tomdeman-bio/Sequence-Search-Tool-for-Antimicrobial-Resistance-SSTAR-
 
 
+````
 #### Contact
 For assistance, feedback or suggestions please contact me via hiren.ghosh@dsmz.de
+````
